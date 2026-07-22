@@ -292,28 +292,23 @@ const answers = [];
 async function finishSurvey(){
 
     const data = {
-
         participant: participant,
-
         answers: answers
-
     };
+
+    console.log(data);
 
     try{
 
-        await fetch(GAS_URL,{
-
+        const response = await fetch(GAS_URL,{
             method:"POST",
-
-            mode:"no-cors",
-
             headers:{
                 "Content-Type":"application/json"
             },
-
             body:JSON.stringify(data)
-
         });
+
+        console.log(await response.text());
 
     }catch(e){
 
@@ -321,12 +316,6 @@ async function finishSurvey(){
 
     }
 
-    document
-        .getElementById("survey-page")
-        .classList.remove("active");
-
-    document
-        .getElementById("finish-page")
-        .classList.add("active");
-
+    document.getElementById("survey-page").classList.remove("active");
+    document.getElementById("finish-page").classList.add("active");
 }
