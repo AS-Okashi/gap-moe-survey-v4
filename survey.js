@@ -50,9 +50,9 @@ document.getElementById("startBtn").onclick = function(){
     document
         .getElementById("guide-page")
         .classList.add("active");
-    
-    
 
+    window.scrollTo(0, 0);
+        
 };
 
 document.getElementById("guideNextBtn").onclick = function(){
@@ -64,6 +64,8 @@ document.getElementById("guideNextBtn").onclick = function(){
     document
         .getElementById("survey-page")
         .classList.add("active");
+
+    window.scrollTo(0, 0);
 
     loadCharacter(currentCharacter);
 
@@ -285,6 +287,8 @@ document.getElementById("nextBtn").onclick = function(){
 
         loadCharacter(currentCharacter);
 
+        window.scrollTo(0, 0);
+
     }else{
 
         finishSurvey();
@@ -335,5 +339,7 @@ async function finishSurvey(){
     document
         .getElementById("finish-page")
         .classList.add("active");
+
+    window.scrollTo(0, 0);
 
 }
