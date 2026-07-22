@@ -1,4 +1,4 @@
-const GAS_URL = "https://script.google.com/macros/s/AKfycbyUqRDsyHkaK1ped-ae6so3RBTvig4cS3j_1rvaDsnt76llFAeOb-wiJQwGsGDRZA-z/exec";
+const GAS_URL = "https://script.google.com/macros/s/AKfycbzn_4OFQkwOJj8y-EZwOnG8nesFDyq1hD1F5bLOio1B9SXMS0LRX43uko26AxdaV0YD/exec";
 
 document.getElementById("startBtn").onclick = function(){
 
