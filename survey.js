@@ -26,6 +26,11 @@ document.getElementById("startBtn").onclick = function(){
 
     }
 
+    participant.id =
+    "P" +
+    Date.now().toString() +
+    Math.floor(Math.random()*1000);
+
     participant.age = age;
 
     participant.gender = gender.value;
@@ -146,6 +151,8 @@ let selectedItem = "";
 const labels={color:'色',pattern:'柄',material:'素材',silhouette:'シルエット',exposure:'露出度',season:'季節感',accessory:'装飾'};
 
 const participant = {
+
+    id:"",
 
     age:"",
     gender:"",
@@ -292,23 +299,28 @@ const answers = [];
 async function finishSurvey(){
 
     const data = {
-        participant: participant,
-        answers: answers
-    };
 
-    console.log(data);
+        participant: participant,
+
+        answers: answers
+
+    };
 
     try{
 
-        const response = await fetch(GAS_URL,{
+        await fetch(GAS_URL,{
+
             method:"POST",
+
+            mode:"no-cors",
+
             headers:{
                 "Content-Type":"application/json"
             },
-            body:JSON.stringify(data)
-        });
 
-        console.log(await response.text());
+            body:JSON.stringify(data)
+
+        });
 
     }catch(e){
 
@@ -316,6 +328,12 @@ async function finishSurvey(){
 
     }
 
-    document.getElementById("survey-page").classList.remove("active");
-    document.getElementById("finish-page").classList.add("active");
+    document
+        .getElementById("survey-page")
+        .classList.remove("active");
+
+    document
+        .getElementById("finish-page")
+        .classList.add("active");
+
 }
