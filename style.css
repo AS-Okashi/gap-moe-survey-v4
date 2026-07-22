@@ -1,0 +1,45 @@
+.page{display:none}.page.active{display:block}body{font-family:sans-serif;background:#111;color:#eee;max-width:1100px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{border:2px solid #555;padding:8px;cursor:pointer}.card.selected{border-color:#f472b6}.card img{width:100%}.original img{max-width:400px} */
+.page{
+    display:none;
+}
+
+.page.active{
+    display:block;
+}
+
+.participant-card{
+
+    max-width:600px;
+    margin:auto;
+    background:#222;
+    border-radius:12px;
+    padding:25px;
+    border:1px solid #555;
+
+}
+
+.participant-card h2{
+
+    color:#F472B6;
+    margin-bottom:20px;
+
+}
+
+.participant-card select{
+
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    background:#111;
+    color:white;
+    border:1px solid #666;
+    border-radius:8px;
+
+}
+
+.participant-card label{
+
+    display:block;
+    margin-top:15px;
+
+}
